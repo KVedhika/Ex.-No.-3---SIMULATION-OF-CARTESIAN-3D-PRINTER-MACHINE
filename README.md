@@ -60,7 +60,10 @@
 
 ## Output:
 
-### Name: 
+<img width="1155" height="547" alt="Screenshot 2026-12-07 162311" src="https://github.com/user-attachments/assets/429dd8b7-01d1-480b-86f4-bb4503d86e41" />
+
+
+### Name: K Vedhika
 ### Register Number:
 
 ## Result: 
